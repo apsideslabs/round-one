@@ -1,6 +1,6 @@
 # Round One
 
-**Train the rounds that cut people out.** An interview trainer with four scored rounds — aptitude and logic, memory and recall, riddles and traps, and a panel you answer in your own words.
+**Train the rounds that cut people out.** An interview trainer with six scored rounds — logic and aptitude, verbal and English, memory and recall, riddles and traps, a panel you answer in your own words, and moral dilemmas you reason through. 114 questions, each round scored on its own axis.
 
 Built as a real application, not a single-file demo: React 19 + TypeScript, Vite, Tailwind CSS v4, Radix primitives, Zustand, Framer Motion, a service worker, and a test suite.
 
@@ -19,16 +19,18 @@ in [`docs/LAB_FIRST.md`](docs/LAB_FIRST.md).
 | Round | What it trains | Content | Scoring |
 | --- | --- | --- | --- |
 | **01 Logic & aptitude** | Series, odd-one-out, syllogisms, data reasoning, arithmetic | 30 questions, 30s each | 10 pts per correct answer |
-| **02 Memory & recall** | Reading a brief once and answering from it | 6 briefs × 3 questions, 12s to read | 10 pts per question |
-| **03 Riddles & traps** | Refusing the reflex answer | 16 riddles, 45s each | 10 pts per riddle |
-| **04 The panel** | Structure of spoken answers | 18 real questions, untimed | 4 structure marks each |
+| **02 Verbal & English** | Synonyms, error spotting, para jumbles, reading comprehension | 24 questions, 45s each | 10 pts per correct answer |
+| **03 Memory & recall** | Reading a brief once and answering from it | 6 briefs × 3 questions, 12s to read | 10 pts per question |
+| **04 Riddles & traps** | Refusing the reflex answer | 16 riddles, 45s each | 10 pts per riddle |
+| **05 The panel** | Structure of spoken answers | 18 real questions, untimed | 4 structure marks each |
+| **06 Moral development** | Reasoning through dilemmas with no correct answer | 8 dilemmas, rated at the end | 10 pts per dilemma |
 
-Plus **6 guides** (classification, number series, syllogisms, data reasoning, STAR answers, salary negotiation) with worked examples, and a **readiness score** weighted across all four rounds.
+Plus **6 guides** (classification, number series, syllogisms, data reasoning, STAR answers, salary negotiation) with worked examples, and a **readiness score** weighted across all six rounds.
 
 ## Features
 
-- **Segmented readiness dial** — four arcs, one per round, filling to your best score.
-- **Score profile** — a hand-drawn radar of all four rounds on every result screen, so the weak axis is obvious.
+- **Segmented readiness dial** — six arcs, one per round, filling to your best score.
+- **Score profile** — a hand-drawn radar of all six rounds on every result screen, so the weak axis is obvious.
 - **Sound and haptics** — correct and incorrect cues generated with the Web Audio API (no audio files), with a mute toggle.
 - **Confetti, ring timer, XP and levels** — game feel that respects `prefers-reduced-motion`.
 - **Command palette** — `⌘K` / `Ctrl K` to jump anywhere; `1`–`4` to answer, `↵` for the next question.
@@ -71,7 +73,7 @@ public/              icons, manifest, service worker
 
 - **content** — every question has four distinct options, an in-range answer and a real explanation; ids are unique; every track has a sensible maximum; track weights sum to 1.
 - **scoring** — readiness is weighted (not averaged), clamps at the maximum, and reaches 100 only when every round is maxed.
-- **render** — the home screen lists all four rounds and renders the dial.
+- **render** — the home screen lists all six rounds and renders the dial.
 
 ## Deploying
 
